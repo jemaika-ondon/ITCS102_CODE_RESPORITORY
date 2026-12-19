@@ -4,14 +4,14 @@
 print('\n------- WELCOME TO PYTHON FUNDAMENTAL LEARNING PROGRAM -------\n')
 
 name = input("Enter your name: ") .title()
-print(f"Let's Learn With Me!! {name}")
+print(f"\nLet's Learn With Me!! {name}")
 
-response = input('Do you want to learn python programming?(yes/no) __ ') .title()
+response = input('\nDo you want to learn python programming?(yes/no) __ ') .title()
 
 if response == 'Yes':
-    print(f'Welcome to Python Programming Learning Program {name}!!')
+    print(f'\nWelcome to Python Programming Learning Program {name}!!')
 else:
-    print(f'Alright, {name}. Maybe next time!')
+    print(f'\nAlright, {name}. Maybe next time!')
     
 while response == 'Yes':
     print('\n ---------- M E N U ----------\n')
@@ -263,7 +263,7 @@ while response == 'Yes':
                     if jade == 1:
                         print('\n----- 1 ARITHMETIC OPERATORS ----- \nUsed to perform mathematical calculations.')
                         print('\nOPERATOR\t\tMEANING\t\t\t\tEXAMPLE')
-                        print('+\t\t\tAddition\t\t\t5 + 3 = 8\n-\t\t\tSubtraction\t\t\t5 - 3 =2\n*\t\t\tMultiplication\t\t\t5 * 3 = 15\n/\t\t\tDivision\t\t\t6 / 3 = 2\n%\t\t\tModulus\t\t\t\t5 % 2 = 1\n**\t\t\tExponentaition\t\t\t2 ** 3 = 8\n//\t\t\tFloop Division\t\t\t7 // 2 = 3 ')
+                        print('+\t\t\tAddition\t\t\t5 + 3 = 8\n-\t\t\tSubtraction\t\t\t5 - 3 =2\n*\t\t\tMultiplication\t\t\t5 * 3 = 15\n/\t\t\tDivision\t\t\t6 / 3 = 2\n%\t\t\tModulus\t\t\t\t5 % 2 = 1\n**\t\t\tExponentiation\t\t\t2 ** 3 = 8\n//\t\t\tFloor Division\t\t\t7 // 2 = 3 ')
                     elif jade == 2:
                         print('\n----- 2 ASSIGNMENT OPERATORS ----- \nUsed to assign or update values in variables.')
                         print('\nOPERATORS\t\tEXAMPLE\t\t\tMEANING')
@@ -375,7 +375,7 @@ while response == 'Yes':
                     elif your == 4:
                         print('\n--- LOGICAL OPERATOR PRACTICE ---')
                         age = int(input('Enter your age: '))
-                        print('\nADD:', age >= 18 and age <= 25)
+                        print('\nAND:', age >= 18 and age <= 25)
                         print('OR:', age < 18 or age > 25)
                         print('NOT:', not (age >= 18))
                     elif your == 0:
