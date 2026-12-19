@@ -15,31 +15,34 @@ else:
     
 while response == 'Yes':
     print('\n ---------- M E N U ----------\n')
-    print('1  PRINT STATEMENTS')
-    print('2  VARIABLES')
-    print('3  ESCAPE SEQUENCE')
-    print('4  OPERATORS')
-    print('5  CONDITIONAL')
-    print('6  LOOPS')
-    print('7  LISTS')
-    print('8  FUNCTION')
-    print('0  --EXIT--')
+    print('[1]  PRINT STATEMENTS')
+    print('[2]  VARIABLES')
+    print('[3]  ESCAPE SEQUENCE')
+    print('[4]  OPERATORS')
+    print('[5]  CONDITIONAL')
+    print('[6]  LOOPS')
+    print('[7]  LISTS')
+    print('[8]  FUNCTION')
+    print('[0]  --EXIT--')
     pick = int(input('\nPick Which You Want to Learn --  '))
     
     if pick == 1:
-        print("\nPrint Statements!!\n")
+        print("\n--- PRINT STATEMENTS ---\n")
         while pick == 1:
+            print('\n---------- ***** ----------')
             print('\n ----- S U B M E N U -----\n')
             print('[1] DEFINITION ')
-            print('[2] EXAMPLE ')
+            print('[2] EXAMPLE (ACTIVITY)')
             print('[3] CODE STUCTURE ')
             print('[4] TRY IT YOURSELF ')
             print('[0] RETURN TO MAIN MENU ')
+            print('\n---------- ***** ----------')
             choose = int(input('\nWhat would you like to explore? ^-^ : '))
             if choose == 1:
                 print('\nPrint Statements are used to show information on the screen. They let your Python program display text, numbers, or results to the user.\nIn simple term: A print statement tells the computer, \"Display this on the screen.\"')
             elif choose == 2:
                 print('\nEXAMPLE\n')
+                print('print(\"Hello World\")\nOUTPUT:\nHello World')
             elif choose == 3:
                 print('\nCode Structure')
                 print('\nprint = command that displays information\n() = holds the information to display\n\"Welcome to Python!\" = the message that will appear\n\nOUTPUT:\n Welcome to Pyhton!')
@@ -114,7 +117,11 @@ while response == 'Yes':
             elif choose == 3:
                 print('\nUSER INPUT\n-Allows the user to enter information or answer into the program using \"input()\"\nEXAMPLE:\nname = input("Enter your name: )')
             elif choose == 4:
-                print('example')
+                print('\n--- EXAMPLE (ACTIVITY)')
+                print('\n# integer variable\nmyFamily=4\nmySubject= 7\nmyAge= 18\n\n# float variable\nmyHeight= 153.5\nmyTemperature= 37.66')
+                print('\n# string variable\nname = \"Jemaika Mae Ondon\"\nemail = \"delusiona67@gmail.com\"\nbirthplace = \"LucenaCity\"\nmyStudentID = \"026A-10000\"\n\n# bolean variable\nisSingle= True\nisSleepDeprived= True\nisOldest= False')
+                print('\nprint(\"My name is\", name)\nprint(\"My student Id is\" ,myStudentID)\nprint(\"Im\" ,myAge, \"years old\")\nprint(\"Im born in\" ,birthplace)\nprint(\"I have\" ,mySubject, \"subject\")')
+                print('\n-- OUTPUT --\nMy name is Jemaika Mae Ondon\nMy student Id is 026A-10000\nIm 18 years old\nIm born in LucenaCity\nI have 7 subject')
             elif choose == 5:
                 print('\n--- TRY IT YOURSELF ---\n')
                 print('Enter 4 different values and identify its data type.')
@@ -154,7 +161,8 @@ while response == 'Yes':
             print('[1] DEFINITION ')
             print('[2] TYPES OF ESCAPE SEQUENCE ')
             print('[3] EXAMPLE (ACTIVITY) ')
-            print('[4] TRY IT YOURSELF ')
+            print('[4] EXAMPLE (CODE CHALLENGE)')
+            print('[5] TRY IT YOURSELF ')
             print('[0] RETURN TO MAIN MENU')
             potato = int(input('\nWhat would you like to explore? ^-^ : '))
             if potato == 1:
@@ -164,14 +172,48 @@ while response == 'Yes':
                 print('\n--- TYPES OF ESCAPE SEQUENCE ---')
                 print('\nNEW LINE (\\n) -- Moves text to a new line.')
                 print('TAB (\\t) -- Adds extra space between text.')
-                print('BACKLASH (\\\) -- Displays a blackslash.')
+                print('BACKLASH (\\\\) -- Displays a blackslash.')
                 print("SINGLE QUOTE (\\') -- Displays a single quatation mark.")
                 print('DOUBLE QUOTE (\\") -- Displays a double quatation mark.')
                 print('CARRIAGE RETURN (\\r) -- Moves the cursor to the beginning of the line.')
                 print('BACKSPACE (\\b) -- Moves the cursor one space backward.')
             elif potato == 3:
-                print('\n--- EXAMPLE ---')
+                print('\n--- EXAMPLE (ACTIVITY) ---')
+                print('\nmotto = \"\\t\\t\\t\\"Do it for you not for them.\\"\\n\\t\\t\\tSee good in all things\"\nprint(motto)')
+                print('\n-- OUTPUT --')
+                motto = "\t\t\t\"Do it for you not for them.\"\n\t\t\tSee good in all things"
+                print(motto)
             elif potato == 4:
+                print('\n--- EXAMPLE (CODE CHALLENGE) ---')
+                print('hakdog = \"\\n\"\nd1 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\\t*\"\nd2 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t*\"\nd3 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t*\"\nd4 = \"\\n\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t*\"\nd5 = \"\\n\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"')
+                print('d6 = \"\\n\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\nd7 = \"\\n\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\nd8 = \"\\n\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\nd9 = \"\\n\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\nd0 = \"\\n\\t*\\t\\t\\t\\t\\t\\t\\t\\t      Hi! My name is\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"')
+                print('di1 = \"\\n\\t*\\t\\t\\t\\t\\t\\t\\t\\t      \\"Jemaika Mae\\"\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\ndi2 = \"\\n\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\ndi3 = \"\\n\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\ndi4 = \"\\n\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"')
+                print('di5 = \"\\n\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\ndi6 = \"\\n\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t\\t\\t*\"\ndi7 = \"\\n\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t\\t\\t*\"\ndi8 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t\\t\\t*\"\ndi9 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t*\\t\\t\\t*\"\ndi0 = \"\\n\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t*\\t*\"')
+                print('print(hakdog, d1, d2, d3, d4, d5, d6, d7, d8, d9, d0, di1, di2, di3, di4, di5, di6, di7, di8, di9, di0)')
+                print('\n-- OUTPUT --')
+                hakdog = "\n"
+                d1 = "\n\t\t\t\t\t\t\t\t\t\t*\t*"
+                d2 = "\n\t\t\t\t\t\t\t\t\t*\t\t\t*"
+                d3 = "\n\t\t\t\t\t\t\t\t*\t\t\t\t\t*"
+                d4 = "\n\t\t\t\t\t\t\t*\t\t\t\t\t\t\t*"
+                d5 = "\n\t\t\t\t\t\t*\t\t\t\t\t\t\t\t\t*"
+                d6 = "\n\t\t\t\t\t*\t\t\t\t\t\t\t\t\t\t\t*"
+                d7 = "\n\t\t\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                d8 = "\n\t\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                d9 = "\n\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                d0 = "\n\t*\t\t\t\t\t\t\t\t      Hi! My name is\t\t\t\t\t\t\t\t\t*"
+                di1 = "\n\t*\t\t\t\t\t\t\t\t      \"Jemaika Mae\"\t\t\t\t\t\t\t\t\t*"
+                di2 = "\n\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                di3 = "\n\t\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                di4 = "\n\t\t\t\t*\t\t\t\t\t\t\t\t\t\t\t\t\t*"
+                di5 = "\n\t\t\t\t\t*\t\t\t\t\t\t\t\t\t\t\t*"
+                di6 = "\n\t\t\t\t\t\t*\t\t\t\t\t\t\t\t\t*"
+                di7 = "\n\t\t\t\t\t\t\t*\t\t\t\t\t\t\t*"
+                di8 = "\n\t\t\t\t\t\t\t\t*\t\t\t\t\t*"
+                di9 = "\n\t\t\t\t\t\t\t\t\t*\t\t\t*"
+                di0 = "\n\t\t\t\t\t\t\t\t\t\t*\t*"
+                print(hakdog, d1, d2, d3, d4, d5, d6, d7, d8, d9, d0, di1, di2, di3, di4, di5, di6, di7, di8, di9, di0)
+            elif potato == 5:
                 print('\n--- TRY IT YOURSELF ---')
                 word1 = input('Enter your first word: ')
                 word2 = input('Enter your seconr word: ')
@@ -202,7 +244,7 @@ while response == 'Yes':
             print('\n----- S U B M E N U -----')
             print('[1] DEFINITION ')
             print('[2] TYPES OF OPERATORS ')
-            print('[3] EXAMPLE (ACTIVITY) ')
+            print('[3] EXAMPLE (CODE CHALLENGE)')
             print('[4] TRY IT YOURSELF ')
             print('[0] RETURN TO MAIN MENU ')
             cocoa = int(input('\nWhat would you like to explore? ^-^ :  '))
@@ -248,7 +290,42 @@ while response == 'Yes':
                         print('OKAY, SEE YOU NEXT TIME!!')
                         exit()
             elif cocoa == 3:
-                print('\n--- EXAMPLE (ACTIVITY)')
+                print('\n--- EXAMPLE (CODE CHALLENGE)')
+                money = int(input('Enter amount --> '))
+                print('\nmoney = int(input(\'Enter amount --> \'))\nk = money//1000\nmoney = money % 1000\nfive_h = money//500\nmoney = money % 500\ntwo_h = money//200\nmoney = money % 200\none_h = money//100')
+                print('money = money % 100\nfives = money//50 \nmoney = money % 50\ntwos = money//20\nmoney = money % 20\nten = money//10\nmoney = money % 10\nfive = money//5\nmoney = money % 5\none = money//1\nmoney = money % 1')
+                print('\nprint(\"\\n\\t\\t\\tMoney to Deposit -->\",money)\nprint(\"\\n\\t\\t\\t1000 -\",k)\nprint(\"\\t\\t\\t500 -\",five_h)\nprint(\"\\t\t\\t200 -\",two_h)\nprint(\"\\t\\t\\t100 -\",one_h)')
+                print('print(\"\\t\\t\\t50 -\",fives)\nprint(\"\\t\\t\\t20 -\",twos)\nprint(\"\\t\\t\\t10 -\",ten)\nprint(\"\\t\\t\\t5 -\",five)\nprint(\"\\t\\t\\t1 -\",one)')
+                print('\n-- OUTPUT -- ')
+                k = money//1000
+                money = money % 1000
+                five_h = money//500
+                money = money % 500
+                two_h = money//200
+                money = money % 200
+                one_h = money//100
+                money = money % 100
+                fives = money//50 
+                money = money % 50
+                twos = money//20
+                money = money % 20
+                ten = money//10
+                money = money % 10
+                five = money//5
+                money = money % 5
+                one = money//1
+                money = money % 1
+
+                print("\n\t\t\tMoney to Deposit -->",money)
+                print("\n\t\t\t1000 -",k)
+                print("\t\t\t500 -",five_h)
+                print("\t\t\t200 -",two_h)
+                print("\t\t\t100 -",one_h)
+                print("\t\t\t50 -",fives)
+                print("\t\t\t20 -",twos)
+                print("\t\t\t10 -",ten)
+                print("\t\t\t5 -",five)
+                print("\t\t\t1 -",one)
             elif cocoa == 4:
                 while cocoa == 4:
                     print('\n--- TRY IT YOURSELF ---')
@@ -336,7 +413,8 @@ while response == 'Yes':
             print('[3] IF-ELSE STATEMENT ')
             print('[4] IF-ELIF-ELSE STATEMENT ')
             print('[5] NESTED IF STATEMENT ')
-            print('[6] TRY IT YOURSELF ')
+            print('[6] EXAMPLE (CODE CHALLENGE)')
+            print('[7] TRY IT YOURSELF ')
             print('[0] RETURN TO MAIN MENU')
             cloud = int(input('\nWhat would you like to explore? ^-^ : '))
             if cloud == 1:
@@ -363,6 +441,36 @@ while response == 'Yes':
                 print('\n--- EXAMPLE ---\nage = 20\nhas_id = True\nif age >= 18:\n\tif has_id == \"True\":\n\t\tprint(\"You can enter.\")')
                 print('\n--- OUTPUT ---\nYou can enter.')
             elif cloud == 6:
+                print('\n--- EXAMPLE (CODE CHALLENGE)')
+                print('\nsender_name = input(\'Enter Your NAME: \')\ntype_of_item = input(\'Enter Your ITEM: \')\nis_Fragile = eval(input(\'Is the item FRAGILE? (True/False): \')) \nweight = eval(input(\'How much does it WEIGHT? (kg): \'))')
+                print('distance = eval(input(\'How far is the DESTINATION? (km): \'))\nis_express = eval(input(\'Do you want EXPRESS delivery? (True/False): \')) \nis_international = eval(input(\'Is this an INTERNATIONAL delivery? (True/False): \')) ')
+                sender_name = input('\nEnter Your NAME: ')
+                type_of_item = input('Enter Your ITEM: ')
+                is_Fragile = eval(input('Is the item FRAGILE? (True/False): ')) 
+                weight = eval(input('How much does it WEIGHT? (kg): '))
+                distance = eval(input('How far is the DESTINATION? (km): '))
+                is_express = eval(input('Do you want EXPRESS delivery? (True/False): ')) 
+                is_international = eval(input('Is this an INTERNATIONAL delivery? (True/False): ')) 
+                base_cost = (weight * 2.50) + (distance * 0.15)
+                print('\nbase_cost = (weight * 2.50) + (distance * 0.15)')
+                print('\nif weight <= 2 and distance <= 100 and is_express == False and is_international == False :\n\tprint(\'Congratulations you got FREE SHIPPING!!\')\nelif is_international and is_express == True:\n\ttotal = (base_cost * 1.40) + 50\n\tprint(\'International Express Fee:$\',total)')
+                print('elif is_express == True or (is_international == True and weight > 20):\n\ttotal = (base_cost * 1.20) + 25\n\tprint(\'Express or Heavy International Fee:$ \',total)\nelif weight > 30 or distance > 1000:\n\ttotal = base_cost + 30 \n\tprint(\'Oversized Fee:$\',total)\nelse:\n\ttotal = base_cost\n\tprint(\'Standard Rate:$\',total)')
+                print('\n-- OUTPUT --')
+                if weight <= 2 and distance <= 100 and is_express == False and is_international == False :
+                    print('Congratulations you got FREE SHIPPING!!')
+                elif is_international and is_express == True:
+                    total = (base_cost * 1.40) + 50
+                    print('International Express Fee:$',total)
+                elif is_express == True or (is_international == True and weight > 20):
+                    total = (base_cost * 1.20) + 25
+                    print('Express or Heavy International Fee:$ ',total)
+                elif weight > 30 or distance > 1000:
+                    total = base_cost + 30 
+                    print('Oversized Fee:$',total)
+                else:
+                    total = base_cost
+                    print('Standard Rate:$',total)
+            elif cloud == 7:
                 print('\n--- TRY IT YOURSELF ---')
                 age = int(input('Enter your age: '))
                 print('if age >= 18:\n\tprint(\'You are an Adult!\')\nelse:\n\tprint(\'You are a Minor!\')')
@@ -474,6 +582,40 @@ while response == 'Yes':
                 print('sort()\t\t\t\tArranges items in order.\nreverse()\t\t\tReverses the order of items.\nclear()\t\t\t\tRemoves all items.')
             elif web == 3:
                 print('\n--- EXAMPLE (ACTIVITY) --- ')
+                print('fruit_basket = []\nfruit_basket = [\'saging\', \'ubas\', \'santol\', \'apple\', \'sharmaine\', \'sinigwelas\', \'sampalok\', \'mango\']\nprint(fruit_basket)')
+                print('\n# list \nfruit_basket.append(\'avocado\')\nfruit_basket.append(\'dragon fruit\')\nfruit_basket.append(\'watermelon\')\nfruit_basket.append(\'papaya\')\nfruit_basket.append(\'strawberry\')\nprint(fruit_basket)\nfruit_basket.insert(1, \'pineapple\')\nprint(fruit_basket)')
+                print('\n# removal or deletion of items within a list\nfruit_basket.pop()\nfruit_basket.pop()\nfruit_basket.pop()\nprint(fruit_basket)\nfruit_basket.remove(\'sampalok\')\nprint(fruit_basket)')
+                print('\n#list slicing\nprint(fruit_basket[6])\nprint(fruit_basket[0])\nprint(fruit_basket[-1])\nprint(fruit_basket[0 : 5])')
+                print('\n-- OUTPUT --')
+                fruit_basket = []
+
+                fruit_basket = ['saging', 'ubas', 'santol', 'apple', 'sharmaine', 'sinigwelas', 'sampalok', 'mango']
+                print(fruit_basket)
+
+                # list 
+                fruit_basket.append('avocado')
+                fruit_basket.append('dragon fruit')
+                fruit_basket.append('watermelon')
+                fruit_basket.append('papaya')
+                fruit_basket.append('strawberry')
+                print(fruit_basket)
+                fruit_basket.insert(1, 'pineapple')
+                print(fruit_basket)
+
+                # removal or deletion of items within a list
+                fruit_basket.pop()
+                fruit_basket.pop()
+                fruit_basket.pop()
+                print(fruit_basket)
+                fruit_basket.remove('sampalok')
+                print(fruit_basket)
+
+                #list slicing
+                print(fruit_basket[6])
+                print(fruit_basket[0])
+                print(fruit_basket[-1])
+                print(fruit_basket[0 : 5])
+                
             elif web == 4:
                 print('\n--- TRY IT YOURSELF --- ')
                 fruits = ['Apple', 'Banana', 'Mango']
@@ -526,7 +668,50 @@ while response == 'Yes':
             if fine == 1:
                 print('\n--- DEFINITION ---\nA reusable block of code designed to perform a specific task. It helps organize code and avoid repeating the same instructions.')
             elif fine == 2:
-                print('\n--- EXAMPLE (ACTIVITY)')
+                print('\n--- EXAMPLE (ACTIVITY) ---')
+                print('\ndef taga_triangle(number):\n\tfor x in range(number, 0, -1):\n\t\tfor y in range(1, x + 1):\n\t\t\tprint(\'*\', end=(\' \'))\n\t\tprint()')
+                print('\ndef sum(x, y):\n\treturn x + y') 
+                print('\ndef box(size):\n\tfor x in range(size + 1):\n\t\tfor y in range(size + 1):\n\t\t\tif y == 0 or x == 0 or x == size or y == size:\n\t\t\t\tprint(\'*\', end=\' \')\n\t\t\telse:\n\t\t\t\tprint(\' \', end=\' \')\n\t\tprint()')
+                print('\ndef my_factorial(number):\n\tfact = 1\n\tfor x in range(number, 0, -1):\n\t\tfact *= x\n\treturn fact')
+                print('\ntaga_triangle(9)\ntaga_triangle(7)\ntaga_triangle(12)\ntaga_triangle(5)\n\nprint(sum(30, 2))\nprint(sum(14, 3) * 100)\n\nbox(5)\nbox(20)\n\nprint(my_factorial(4))')
+                print('\n-- OUTPUT --')
+                def taga_triangle(number):
+                    for x in range(number, 0, -1):
+                        for y in range(1, x + 1):
+                            print('*', end=(' '))
+                        print()
+
+                def sum(x, y):
+                    return x + y 
+
+                def box(size):
+                    for x in range(size + 1):
+                        for y in range(size + 1):
+                            if y == 0 or x == 0 or x == size or y == size:
+                                print('*', end=' ')
+                            else:
+                                print(' ', end=' ')
+                        print()
+
+                def my_factorial(number):
+                    fact = 1
+                    for x in range(number, 0, -1):
+                        fact *= x
+                    return fact
+
+                taga_triangle(9)
+                taga_triangle(7)
+                taga_triangle(12)
+                taga_triangle(5)
+
+                print(sum(30, 2))
+                print(sum(14, 3) * 100)
+
+                box(5)
+                box(20)
+
+                print(my_factorial(4))
+                
             elif fine == 3:
                 print('\n--- TRY IT YOURSELF ---')
                 print('def greet(name):\n\tprint(\'Hello,\', name + \'!\')\n\tprint(\'Welcome to Python Functions!\')')
